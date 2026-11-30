@@ -26,7 +26,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/alejandr0o7/zoo-fantastico.git'
+                git branch: 'main', url: 'https://github.com/juansanabria0607/zoologico-fantastico.git'
             }
         }
         stage('Run Tests') {
